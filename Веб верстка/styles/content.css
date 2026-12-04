@@ -1,0 +1,69 @@
+body {
+  background: #005cf9;
+}
+
+.poster {
+  position: relative;
+  width: 100%;
+  max-width: 1440px;
+  margin: 0 auto;
+  aspect-ratio: 1440 / 3424;
+}
+
+.marquee,
+.feeding,
+.boxes,
+.panel,
+.chicken-leg,
+.box {
+  position: absolute;
+}
+
+.marquee,
+.feeding,
+.boxes {
+  overflow: hidden;
+}
+
+.marquee,
+.feeding {
+  background: #ffefb0;
+}
+
+.marquee-track {
+  display: flex;
+  width: 100%;
+  height: 100%;
+  margin-left: -2.5846%;
+  gap: 2.6754%;
+}
+
+.word {
+  flex: 0 0 24.483%;
+  width: 24.483%;
+  height: 100%;
+}
+
+.long-shmyak,
+.food-route {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+}
+
+.boxes {
+  background: black;
+}
+
+.box-art {
+  position: absolute;
+  inset: 0;
+}
+
+.box-art img {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+}

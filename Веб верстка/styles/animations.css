@@ -1,0 +1,67 @@
+/* Бегущачя строка с логотиопм шмяк */
+.marquee-track {
+  animation: marquee 1s linear infinite;
+}
+
+.word {
+  transition: filter 0.1s ease;
+}
+
+.word:hover {
+  filter: brightness(0);
+}
+
+@keyframes marquee {
+  to { transform: translateX(-27.1584%); }
+}
+
+/* Ножка падает в рот. Кружок начинает движение на 19% цикла. */
+.chicken-leg {
+  animation: drop 7s infinite;
+}
+
+@keyframes drop {
+  0% {
+    transform: translateY(-325%);
+    opacity: 1;
+  }
+
+  19% {
+    transform: translateY(-4%);
+    opacity: 1;
+  }
+
+  21% {
+    transform: translateY(27%);
+    opacity: 0;
+  }
+
+  100% { opacity: 0; }
+}
+
+
+
+/*  Сначала коробка качается, затем Шмяк вылазит */
+.box-shmyak {
+  transform: translateY(3%);
+  opacity: 0;
+  transition: transform 0.42s ease-in-out, opacity 0s linear 0.42s;
+}
+
+.box:hover .box-art,
+.box:focus-visible .box-art {
+  animation: shake 0.28s ease-in-out;
+}
+
+.box:hover .box-shmyak,
+.box:focus-visible .box-shmyak {
+  transform: translateY(-42%) scaleY(1.55);
+  opacity: 1;
+  transition: transform 0.38s ease-out 0.28s, opacity 0s linear 0.28s;
+}
+
+@keyframes shake {
+  0%, 100% { transform: rotate(0deg); }
+  25% { transform: rotate(-4deg); }
+  75% { transform: rotate(4deg); }
+}
